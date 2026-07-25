@@ -2,9 +2,9 @@
 
 #include <QApplication>
 
-int main(int Argc, char* Argv[])
+int main(int Argc, char* pArgv[])
 {
-    QApplication Application(Argc, Argv);
+    QApplication Application(Argc, pArgv);
 
     RaycasterEngine::Controller Controller;
     Controller.Run();

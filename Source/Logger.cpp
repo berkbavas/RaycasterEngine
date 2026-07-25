@@ -68,7 +68,7 @@ void RaycasterEngine::Logger::QtMessageOutputCallback(QtMsgType Type, const QMes
     }
 }
 
-bool RaycasterEngine::Logger::isLogEnabledFor(LogLevel LogLevel)
+bool RaycasterEngine::Logger::IsLogEnabledFor(LogLevel LogLevel)
 {
     return mLogLevel <= LogLevel;
 }
