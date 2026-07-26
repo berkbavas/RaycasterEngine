@@ -20,10 +20,10 @@ namespace RaycasterEngine
         int GetHeight() const { return mHeight; }
 
       private:
-        GLuint mId{ 0 };
-        GLuint mTarget{ 0 };
-        GLuint mUnit{ 0 };
-        QString mName;
+        GLuint mId{ 0 };     // OpenGL texture ID
+        GLuint mTarget{ 0 }; // OpenGL texture target (e.g., GL_TEXTURE_2D)
+        GLuint mUnit{ 0 };   // 0, 1, 2, 3, ... (GL_TEXTURE0 + mUnit)
+        QString mName;       // Texture name (e.g., "all", "wall", "floor", etc.)
         int mWidth{ 0 };
         int mHeight{ 0 };
     };

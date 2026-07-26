@@ -95,10 +95,10 @@ void main()
             Side = 1;
         }
 
-        int node = imageLoad(worldMap, Map).r;
+        int Node = imageLoad(worldMap, Map).r;
 
         // Check if ray has hit a wall
-        if (node > 0)
+        if (Node > 0)
             Hit = 1;
 
         DoF++;
